@@ -1,0 +1,16 @@
+#ifndef CHASSIS_CONFIG_H
+#define CHASSIS_CONFIG_H
+/* 开环测试：占空比千分之一，200=20%。不是编码器实测速度。 */
+#define CHASSIS_PWM_HZ 20000U
+#define CHASSIS_MAX_DUTY_PERMILLE 350
+#define CHASSIS_RAMP_STEP_PERMILLE 25
+#define CHASSIS_RAMP_PERIOD_MS 10U
+#define CHASSIS_REVERSE_PAUSE_MS 40U
+#define CHASSIS_COMMAND_TIMEOUT_MS 750U
+/* 目标mm/s、rad/s映射PWM的暂定刻度，尚未经实际轮速标定。 */
+#define CHASSIS_OPENLOOP_SPEED_SCALE 1000.0f
+#define CHASSIS_OPENLOOP_YAW_SCALE 3.0f
+/* 镜像安装默认相反极性。架空测试F，按实物调整；+1=IN1高/IN2低前进。 */
+#define CHASSIS_LEFT_POLARITY 1
+#define CHASSIS_RIGHT_POLARITY -1
+#endif
